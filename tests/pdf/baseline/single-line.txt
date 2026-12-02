@@ -1,0 +1,24 @@
+Proposal: [DocGen Demo] Single line item
+Generated Jan 15, 2027 · Stage Prospecting
+
+CUSTOMER                                                      PRIMARY CONTACT
+[DocGen Demo] Juniper & Finch Supply                          Casey O’Flynn
+100 Sample Way                                                casey@example.invalid
+Sampleton 00000 US                                            555-0100
+CLOSE DATE                                                    OPPORTUNITY OWNER
+Mar 31, 2027                                                  Demo Owner (synthetic)
+
+Product code                    Product                                           Qty   Unit price   Discount   Line total
+
+DOCGEN-DEMO-FLT-001-01          Precision filter & mounting kit                    1      $24.50        10%      $22.05
+                                SAMPLE LINE 1 — INSTALLATION & MOUNTING
+
+                                                                                                     Subtotal    $24.50
+                                                                                            Total discount         $2.45
+                                                                                                        Total    $22.05
+
+
+
+
+                                                      Page 1 of 1
+

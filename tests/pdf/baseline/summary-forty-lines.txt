@@ -1,0 +1,24 @@
+Summary: [DocGen Demo] Pagination sample — a
+long opportunity name for wrapping
+Generated Jan 15, 2027 · Stage Prospecting · Close Mar 31, 2027
+
+
+  CUSTOMER
+  [DocGen Demo] Juniper & Finch Supply
+  Casey O’Flynn · casey@example.invalid
+
+
+  SCOPE
+  40 line item(s) included in the detailed proposal.
+
+
+  TOTALS
+  Subtotal $75,907.50
+  Discount $73.50
+  Total $75,834.00
+
+
+
+
+                                                       Page 1 of 1
+

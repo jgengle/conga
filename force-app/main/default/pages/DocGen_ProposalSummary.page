@@ -1,0 +1,42 @@
+<apex:page controller="DocGenPdfController" renderAs="application/pdf" applyBodyTag="false" showHeader="false" sidebar="false" standardStylesheets="false">
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Summary {!rec.opportunityName}</title>
+  <style>
+    @page { size: letter; margin: 0.6in; }
+    body { font-family: Helvetica, Arial, sans-serif; font-size: 11pt; color: #16325c; }
+    h1 { font-size: 20pt; margin: 0 0 4px; }
+    .meta { color: #54698d; margin-bottom: 18px; }
+    .label { font-size: 8pt; color: #706e6b; text-transform: uppercase; }
+    .box { border: 1px solid #c9c7c5; padding: 14px; margin-bottom: 14px; }
+    .total { font-size: 16pt; font-weight: bold; }
+    .note { background: #fef3c7; padding: 8px; margin: 12px 0; }
+  </style>
+</head>
+<body>
+  <h1>Summary: {!rec.opportunityName}</h1>
+  <div class="meta">Stage {!rec.stageName} &middot; Close {!rec.closeDateText}</div>
+
+  <div class="box">
+    <div class="label">Customer</div>
+    <div>{!rec.accountName}</div>
+    <div>{!rec.contactName} &middot; {!rec.contactEmail}</div>
+  </div>
+
+  <div class="box">
+    <div class="label">Scope</div>
+    <apex:outputPanel rendered="{!rec.hasLines}"><div>{!rec.lineCount} line item(s) included in the detailed proposal.</div></apex:outputPanel>
+    <apex:outputPanel rendered="{!NOT(rec.hasLines)}"><div>No line items on this opportunity.</div></apex:outputPanel>
+    <apex:outputPanel rendered="{!rec.showDiscountSection}"><div class="note">Volume discounts apply to this proposal only.</div></apex:outputPanel>
+  </div>
+
+  <div class="box">
+    <div class="label">Totals</div>
+    <div>Subtotal {!rec.subtotalText}</div>
+    <div>Discount {!rec.discountTotalText}</div>
+    <div class="total">Total {!rec.totalText}</div>
+  </div>
+</body>
+</html>
+</apex:page>

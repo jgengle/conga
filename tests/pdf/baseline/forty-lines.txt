@@ -1,0 +1,161 @@
+Proposal: [DocGen Demo] Pagination sample — a long
+opportunity name for wrapping
+Generated Jan 15, 2027 · Stage Prospecting
+
+CUSTOMER                                                      PRIMARY CONTACT
+[DocGen Demo] Juniper & Finch Supply                          Casey O’Flynn
+100 Sample Way                                                casey@example.invalid
+Sampleton 00000 US                                            555-0100
+CLOSE DATE                                                    OPPORTUNITY OWNER
+Mar 31, 2027                                                  Demo Owner (synthetic)
+
+Product code                   Product                                          Qty    Unit price   Discount    Line total
+
+DOCGEN-DEMO-FLT-001-01         Precision filter & mounting kit                   1       $24.50        10%       $22.05
+                               SAMPLE LINE 1 — INSTALLATION & MOUNTING
+
+SYN-SUP-200-02                 Premium support plan                              2     $480.00          0%      $960.00
+                               SAMPLE LINE 2 — INSTALLATION & MOUNTING
+
+SYN-TRN-300-03                 Onsite training day                               3 $1,950.50            0%     $5,851.50
+                               SAMPLE LINE 3 — INSTALLATION & MOUNTING
+
+SYN-STG-500-04                 Storage block 500 GB                              4       $75.25         0%      $301.00
+                               SAMPLE LINE 4 — INSTALLATION & MOUNTING
+
+DOCGEN-DEMO-FLT-001-05         Precision filter & mounting kit                   5       $24.50        10%      $110.25
+                               SAMPLE LINE 5 — INSTALLATION & MOUNTING
+
+SYN-SUP-200-06                 Premium support plan                              1     $480.00          0%      $480.00
+                               SAMPLE LINE 6 — INSTALLATION & MOUNTING
+
+SYN-TRN-300-07                 Onsite training day                               2 $1,950.50            0%     $3,901.00
+                               SAMPLE LINE 7 — INSTALLATION & MOUNTING
+
+SYN-STG-500-08                 Storage block 500 GB                              3       $75.25         0%      $225.75
+                               SAMPLE LINE 8 — INSTALLATION & MOUNTING
+
+DOCGEN-DEMO-FLT-001-09         Precision filter & mounting kit                   4       $24.50        10%       $88.20
+                               SAMPLE LINE 9 — INSTALLATION & MOUNTING
+
+SYN-SUP-200-10                 Premium support plan                              5     $480.00          0%     $2,400.00
+                               SAMPLE LINE 10 — INSTALLATION & MOUNTING
+
+SYN-TRN-300-11                 Onsite training day                               1 $1,950.50            0%     $1,950.50
+                               SAMPLE LINE 11 — INSTALLATION & MOUNTING
+
+SYN-STG-500-12                 Storage block 500 GB                              2       $75.25         0%      $150.50
+                               SAMPLE LINE 12 — INSTALLATION & MOUNTING
+
+DOCGEN-DEMO-FLT-001-13         Precision filter & mounting kit                   3       $24.50        10%       $66.15
+                               SAMPLE LINE 13 — INSTALLATION & MOUNTING
+
+SYN-SUP-200-14                 Premium support plan                              4     $480.00          0%     $1,920.00
+                               SAMPLE LINE 14 — INSTALLATION & MOUNTING
+
+SYN-TRN-300-15                 Onsite training day                               5 $1,950.50            0%     $9,752.50
+                               SAMPLE LINE 15 — INSTALLATION & MOUNTING
+
+                                                                                                    Subtotal $75,907.50
+                                                                                           Total discount        $73.50
+                                                                                                       Total $75,834.00
+
+
+
+
+                                                      Page 1 of 3
+Product code             Product                                    Qty   Unit price   Discount    Line total
+
+SYN-STG-500-16           Storage block 500 GB                        1      $75.25         0%       $75.25
+                         SAMPLE LINE 16 — INSTALLATION & MOUNTING
+
+DOCGEN-DEMO-FLT-001-17   Precision filter & mounting kit             2      $24.50        10%       $44.10
+                         SAMPLE LINE 17 — INSTALLATION & MOUNTING
+
+SYN-SUP-200-18           Premium support plan                        3    $480.00          0%     $1,440.00
+                         SAMPLE LINE 18 — INSTALLATION & MOUNTING
+
+SYN-TRN-300-19           Onsite training day                         4 $1,950.50           0%     $7,802.00
+                         SAMPLE LINE 19 — INSTALLATION & MOUNTING
+
+SYN-STG-500-20           Storage block 500 GB                        5      $75.25         0%      $376.25
+                         SAMPLE LINE 20 — INSTALLATION & MOUNTING
+
+DOCGEN-DEMO-FLT-001-21   Precision filter & mounting kit             1      $24.50        10%       $22.05
+                         SAMPLE LINE 21 — INSTALLATION & MOUNTING
+
+SYN-SUP-200-22           Premium support plan                        2    $480.00          0%      $960.00
+                         SAMPLE LINE 22 — INSTALLATION & MOUNTING
+
+SYN-TRN-300-23           Onsite training day                         3 $1,950.50           0%     $5,851.50
+                         SAMPLE LINE 23 — INSTALLATION & MOUNTING
+
+SYN-STG-500-24           Storage block 500 GB                        4      $75.25         0%      $301.00
+                         SAMPLE LINE 24 — INSTALLATION & MOUNTING
+
+DOCGEN-DEMO-FLT-001-25   Precision filter & mounting kit             5      $24.50        10%      $110.25
+                         SAMPLE LINE 25 — INSTALLATION & MOUNTING
+
+SYN-SUP-200-26           Premium support plan                        1    $480.00          0%      $480.00
+                         SAMPLE LINE 26 — INSTALLATION & MOUNTING
+
+SYN-TRN-300-27           Onsite training day                         2 $1,950.50           0%     $3,901.00
+                         SAMPLE LINE 27 — INSTALLATION & MOUNTING
+
+SYN-STG-500-28           Storage block 500 GB                        3      $75.25         0%      $225.75
+                         SAMPLE LINE 28 — INSTALLATION & MOUNTING
+
+DOCGEN-DEMO-FLT-001-29   Precision filter & mounting kit             4      $24.50        10%       $88.20
+                         SAMPLE LINE 29 — INSTALLATION & MOUNTING
+
+SYN-SUP-200-30           Premium support plan                        5    $480.00          0%     $2,400.00
+                         SAMPLE LINE 30 — INSTALLATION & MOUNTING
+
+SYN-TRN-300-31           Onsite training day                         1 $1,950.50           0%     $1,950.50
+                         SAMPLE LINE 31 — INSTALLATION & MOUNTING
+
+SYN-STG-500-32           Storage block 500 GB                        2      $75.25         0%      $150.50
+                         SAMPLE LINE 32 — INSTALLATION & MOUNTING
+
+DOCGEN-DEMO-FLT-001-33   Precision filter & mounting kit             3      $24.50        10%       $66.15
+                         SAMPLE LINE 33 — INSTALLATION & MOUNTING
+
+SYN-SUP-200-34           Premium support plan                        4    $480.00          0%     $1,920.00
+                         SAMPLE LINE 34 — INSTALLATION & MOUNTING
+
+SYN-TRN-300-35           Onsite training day                         5 $1,950.50           0%     $9,752.50
+                         SAMPLE LINE 35 — INSTALLATION & MOUNTING
+
+                                                                                       Subtotal $75,907.50
+                                                                              Total discount        $73.50
+                                                                                          Total $75,834.00
+
+
+
+                                                Page 2 of 3
+Product code             Product                                    Qty   Unit price   Discount    Line total
+
+SYN-STG-500-36           Storage block 500 GB                        1      $75.25         0%       $75.25
+                         SAMPLE LINE 36 — INSTALLATION & MOUNTING
+
+DOCGEN-DEMO-FLT-001-37   Precision filter & mounting kit             2      $24.50        10%       $44.10
+                         SAMPLE LINE 37 — INSTALLATION & MOUNTING
+
+SYN-SUP-200-38           Premium support plan                        3    $480.00          0%     $1,440.00
+                         SAMPLE LINE 38 — INSTALLATION & MOUNTING
+
+SYN-TRN-300-39           Onsite training day                         4 $1,950.50           0%     $7,802.00
+                         SAMPLE LINE 39 — INSTALLATION & MOUNTING
+
+SYN-STG-500-40           Storage block 500 GB                        5      $75.25         0%      $376.25
+                         SAMPLE LINE 40 — INSTALLATION & MOUNTING
+
+                                                                                       Subtotal $75,907.50
+                                                                              Total discount        $73.50
+                                                                                          Total $75,834.00
+
+
+
+
+                                                Page 3 of 3
+

@@ -1,0 +1,23 @@
+{
+  "contractVersion": "1.0.0",
+  "templates": [
+    {
+      "id": "proposal-standard",
+      "version": "1.0.0",
+      "label": "Standard proposal (line items)",
+      "description": "Full line-item table with repeated headers, discounts and totals.",
+      "isDefault": true,
+      "file": "proposal-standard.html",
+      "required": ["opportunity.name", "opportunity.closeDate", "account.name"]
+    },
+    {
+      "id": "proposal-summary",
+      "version": "1.0.0",
+      "label": "Summary proposal (totals only)",
+      "description": "One-page summary with totals and line count. No line table.",
+      "isDefault": false,
+      "file": "proposal-summary.html",
+      "required": ["opportunity.name", "account.name"]
+    }
+  ]
+}

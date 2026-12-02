@@ -1,0 +1,36 @@
+Proposal: [DocGen Demo] No discounts
+Generated Jan 15, 2027 · Stage Closed Won
+
+CUSTOMER                                                     PRIMARY CONTACT
+[DocGen Demo] Juniper & Finch Supply                         Casey O’Flynn
+100 Sample Way                                               casey@example.invalid
+Sampleton 00000 US                                           555-0100
+CLOSE DATE                                                   OPPORTUNITY OWNER
+Mar 31, 2027                                                 Demo Owner (synthetic)
+
+Product code                  Product                                          Qty    Unit price   Discount    Line total
+
+DOCGEN-DEMO-FLT-001-01        Precision filter & mounting kit                   1       $24.50          0%      $24.50
+                              SAMPLE LINE 1 — INSTALLATION & MOUNTING
+
+SYN-SUP-200-02                Premium support plan                              2     $480.00           0%     $960.00
+                              SAMPLE LINE 2 — INSTALLATION & MOUNTING
+
+SYN-TRN-300-03                Onsite training day                               3    $1,950.50          0%    $5,851.50
+                              SAMPLE LINE 3 — INSTALLATION & MOUNTING
+
+SYN-STG-500-04                Storage block 500 GB                              4       $75.25          0%     $301.00
+                              SAMPLE LINE 4 — INSTALLATION & MOUNTING
+
+DOCGEN-DEMO-FLT-001-05        Precision filter & mounting kit                   5       $24.50          0%     $122.50
+                              SAMPLE LINE 5 — INSTALLATION & MOUNTING
+
+                                                                                                   Subtotal   $7,259.50
+                                                                                          Total discount          $0.00
+                                                                                                      Total   $7,259.50
+
+
+
+
+                                                     Page 1 of 1
+

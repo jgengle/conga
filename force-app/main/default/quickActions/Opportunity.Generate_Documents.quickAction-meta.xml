@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QuickAction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Generate a PDF from a template and save it to this Opportunity in Files.</description>
+    <label>Generate Documents</label>
+    <lightningComponent>c:docGenerateDocuments</lightningComponent>
+    <optionsCreateFeedItem>false</optionsCreateFeedItem>
+    <type>LightningComponent</type>
+</QuickAction>

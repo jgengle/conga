@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Proposal {{ opportunity.name | text }}</title>
+<style>
+  @page { size: Letter; margin: 0.6in 0.6in 0.8in 0.6in; }
+  body { font-family: Helvetica, Arial, sans-serif; font-size: 10pt; color: #16325c; margin: 0; }
+  h1 { font-size: 18pt; margin: 0 0 4px; }
+  .meta { color: #54698d; margin-bottom: 14px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 18px; margin-bottom: 14px; }
+  .label { font-size: 8pt; text-transform: uppercase; color: #706e6b; }
+  table { width: 100%; border-collapse: collapse; }
+  thead { display: table-header-group; }
+  tfoot { display: table-footer-group; }
+  tr { page-break-inside: avoid; }
+  th { text-align: left; background: #f3f3f3; border-bottom: 1px solid #c9c7c5; padding: 5px; font-size: 8.5pt; }
+  td { border-bottom: 1px solid #e5e5e5; padding: 5px; vertical-align: top; overflow-wrap: anywhere; }
+  td.num, th.num { text-align: right; white-space: nowrap; }
+  tfoot td { border: none; font-weight: bold; }
+  .note { background: #fef3c7; padding: 8px; margin: 12px 0; }
+  .empty { color: #706e6b; font-style: italic; }
+</style>
+</head>
+<body>
+<h1>Proposal: {{ opportunity.name }}</h1>
+<div class="meta">Generated {{ generatedDate | date }} &middot; Stage {{ opportunity.stageName }}</div>
+
+<div class="grid">
+  <div><div class="label">Customer</div>{{ account.name }}<br>{{ account.billingStreet }}<br>{{ account.billingCity }} {{ account.billingPostalCode }} {{ account.billingCountry }}</div>
+  <div><div class="label">Primary contact</div>{{ contact.name }}<br>{{ contact.email }}<br>{{ contact.phone }}</div>
+  <div><div class="label">Close date</div>{{ opportunity.closeDate | date }}</div>
+  <div><div class="label">Opportunity owner</div>{{ opportunity.ownerName }}</div>
+</div>
+
+{{#showDiscountSection}}<div class="note">Volume discounts shown per line are synthetic and apply to this proposal only.</div>{{/showDiscountSection}}
+
+<table>
+  <thead>
+    <tr><th>Product code</th><th>Product</th><th class="num">Qty</th><th class="num">Unit price</th><th class="num">Discount</th><th class="num">Line total</th></tr>
+  </thead>
+  <tbody>
+    {{#lines}}
+    <tr>
+      <td>{{ productCode }}</td>
+      <td>{{ productName }}<br><span class="label">{{ description }}</span></td>
+      <td class="num">{{ quantity | number }}</td>
+      <td class="num">{{ unitPriceCents | money }}</td>
+      <td class="num">{{ discountPct | percent }}</td>
+      <td class="num">{{ lineTotalCents | money }}</td>
+    </tr>
+    {{/lines}}
+    {{^lines}}<tr><td colspan="6" class="empty">No line items on this opportunity.</td></tr>{{/lines}}
+  </tbody>
+  <tfoot>
+    <tr><td colspan="5" class="num">Subtotal</td><td class="num">{{ subtotalCents | money }}</td></tr>
+    <tr><td colspan="5" class="num">Total discount</td><td class="num">{{ discountTotalCents | money }}</td></tr>
+    <tr><td colspan="5" class="num">Total</td><td class="num">{{ totalCents | money }}</td></tr>
+  </tfoot>
+</table>
+</body>
+</html>

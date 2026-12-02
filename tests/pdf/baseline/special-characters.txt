@@ -1,0 +1,33 @@
+Proposal: O’Brien & Sons <Ltd> "Pilot" Café Ñandú
+Generated Jan 15, 2027 · Stage Negotiation
+
+CUSTOMER                                                        PRIMARY CONTACT
+[DocGen Demo] Juniper & Finch Supply                            Casey O’Flynn
+100 Sample Way                                                  casey@example.invalid
+Sampleton 00000 US                                              555-0100
+CLOSE DATE                                                      OPPORTUNITY OWNER
+Mar 31, 2027                                                    Demo Owner (synthetic)
+
+ Volume discounts shown per line are synthetic and apply to this proposal only.
+
+Product code                  Product                                               Qty   Unit price Discount   Line total
+
+DOCGEN-DEMO-FLT-001-          Precision filter & mounting kit                        1     $24.50       10%      $22.05
+01                            CAFÉ "ÑANDÚ" <B>BOLD</B> & MORE, O’FLYNN’S
+                              ORDER
+
+SYN-SUP-200-02                Premium support plan                                   2    $480.00        0%     $960.00
+                              SAMPLE LINE 2 — INSTALLATION & MOUNTING
+
+SYN-TRN-300-03                Onsite training day                                    3 $1,950.50         0% $5,851.50
+                              SAMPLE LINE 3 — INSTALLATION & MOUNTING
+
+                                                                                                    Subtotal $6,836.00
+                                                                                             Total discount        $2.45
+                                                                                                       Total $6,833.55
+
+
+
+
+                                                        Page 1 of 1
+

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Generate Documents (demo)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="app-bar">
+    <div class="app-title">Generate Documents</div>
+    <div class="app-tag" aria-label="Environment">Local demo · synthetic data</div>
+  </header>
+
+  <main id="app" class="page" aria-live="off">
+    <p class="muted">Loading…</p>
+  </main>
+
+  <dialog id="confirm" aria-labelledby="confirm-title">
+    <form method="dialog" class="dialog-body">
+      <h2 id="confirm-title">Save document to record?</h2>
+      <p id="confirm-text"></p>
+      <div class="dialog-actions">
+        <button type="button" class="btn" id="confirm-cancel" data-testid="save-cancel">Cancel</button>
+        <button type="button" class="btn btn-brand" id="confirm-ok" data-testid="save-confirm">Save to record</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

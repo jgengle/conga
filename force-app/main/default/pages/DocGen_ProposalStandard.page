@@ -1,0 +1,65 @@
+<apex:page controller="DocGenPdfController" renderAs="application/pdf" applyBodyTag="false" showHeader="false" sidebar="false" standardStylesheets="false">
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Proposal {!rec.opportunityName}</title>
+  <style>
+    @page { size: letter; margin: 0.6in 0.6in 0.8in 0.6in; }
+    body { font-family: Helvetica, Arial, sans-serif; font-size: 10pt; color: #16325c; }
+    h1 { font-size: 18pt; margin: 0 0 4px; }
+    .meta { color: #54698d; margin-bottom: 14px; }
+    .label { font-size: 8pt; color: #706e6b; text-transform: uppercase; }
+    table { width: 100%; border-collapse: collapse; }
+    thead { display: table-header-group; }
+    th { text-align: left; background: #f3f3f3; border-bottom: 1px solid #c9c7c5; padding: 5px; font-size: 8.5pt; }
+    td { border-bottom: 1px solid #e5e5e5; padding: 5px; vertical-align: top; }
+    .num { text-align: right; white-space: nowrap; }
+    .note { background: #fef3c7; padding: 8px; margin: 12px 0; }
+    .total td { border: none; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Proposal: {!rec.opportunityName}</h1>
+  <div class="meta">Stage {!rec.stageName} &middot; Close {!rec.closeDateText}</div>
+
+  <table>
+    <tr>
+      <td><div class="label">Customer</div>{!rec.accountName}<br />{!rec.accountStreet}<br />{!rec.accountCity} {!rec.accountPostal} {!rec.accountCountry}</td>
+      <td><div class="label">Primary contact</div>{!rec.contactName}<br />{!rec.contactEmail}<br />{!rec.contactPhone}</td>
+    </tr>
+  </table>
+
+  <apex:outputPanel rendered="{!rec.showDiscountSection}">
+    <div class="note">Volume discounts shown per line are synthetic and apply to this proposal only.</div>
+  </apex:outputPanel>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Product code</th><th>Product</th><th class="num">Qty</th><th class="num">Unit price</th><th class="num">Discount</th><th class="num">Line total</th>
+      </tr>
+    </thead>
+    <tbody>
+      <apex:repeat value="{!rec.lines}" var="line">
+        <tr>
+          <td>{!line.productCode}</td>
+          <td>{!line.productName}<br /><span class="label">{!line.description}</span></td>
+          <td class="num">{!line.quantityText}</td>
+          <td class="num">{!line.unitPriceText}</td>
+          <td class="num">{!line.discountText}</td>
+          <td class="num">{!line.lineTotalText}</td>
+        </tr>
+      </apex:repeat>
+      <apex:outputPanel rendered="{!NOT(rec.hasLines)}">
+        <tr><td colspan="6">No line items on this opportunity.</td></tr>
+      </apex:outputPanel>
+    </tbody>
+    <tfoot>
+      <tr class="total"><td colspan="5" class="num">Subtotal</td><td class="num">{!rec.subtotalText}</td></tr>
+      <tr class="total"><td colspan="5" class="num">Total discount</td><td class="num">{!rec.discountTotalText}</td></tr>
+      <tr class="total"><td colspan="5" class="num">Total</td><td class="num">{!rec.totalText}</td></tr>
+    </tfoot>
+  </table>
+</body>
+</html>
+</apex:page>

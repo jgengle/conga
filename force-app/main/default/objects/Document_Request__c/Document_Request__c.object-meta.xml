@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Document Request</label>
+    <pluralLabel>Document Requests</pluralLabel>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>Private</sharingModel>
+    <nameField>
+        <label>Request Name</label>
+        <type>AutoNumber</type>
+        <displayFormat>DR-{00000000}</displayFormat>
+    </nameField>
+    <fields>
+        <fullName>Request_Key__c</fullName>
+        <label>Request Key</label>
+        <description>Client-generated idempotency key. Unique: prevents a second save for the same request.</description>
+        <externalId>true</externalId>
+        <unique>true</unique>
+        <caseSensitive>true</caseSensitive>
+        <required>true</required>
+        <type>Text</type>
+        <length>64</length>
+    </fields>
+    <fields>
+        <fullName>Record__c</fullName>
+        <label>Record Id</label>
+        <required>true</required>
+        <type>Text</type>
+        <length>18</length>
+    </fields>
+    <fields>
+        <fullName>Template_Id__c</fullName>
+        <label>Template Id</label>
+        <required>true</required>
+        <type>Text</type>
+        <length>40</length>
+    </fields>
+    <fields>
+        <fullName>Template_Version__c</fullName>
+        <label>Template Version</label>
+        <type>Text</type>
+        <length>20</length>
+    </fields>
+    <fields>
+        <fullName>Status__c</fullName>
+        <label>Status</label>
+        <required>true</required>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value><fullName>Pending</fullName><default>true</default><label>Pending</label></value>
+                <value><fullName>Saved</fullName><default>false</default><label>Saved</label></value>
+                <value><fullName>Failed</fullName><default>false</default><label>Failed</label></value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Filename__c</fullName>
+        <label>Filename</label>
+        <type>Text</type>
+        <length>120</length>
+    </fields>
+    <fields>
+        <fullName>Content_Document_Id__c</fullName>
+        <label>Content Document Id</label>
+        <type>Text</type>
+        <length>18</length>
+    </fields>
+    <fields>
+        <fullName>Content_Version_Id__c</fullName>
+        <label>Content Version Id</label>
+        <type>Text</type>
+        <length>18</length>
+    </fields>
+</CustomObject>

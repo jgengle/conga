@@ -1,0 +1,22 @@
+{
+  "name": "docgen-overnight-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Synthetic local demo of a Generate Documents replacement: contract, renderer, browser UI and tests. No Conga or Salesforce dependency.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "fixtures": "node renderer/fixtures/generate-fixtures.mjs",
+    "render": "node renderer/src/cli.mjs",
+    "serve": "node server/server.mjs",
+    "test:unit": "node --test tests/unit/*.test.mjs",
+    "test:e2e": "node --test --test-timeout=120000 tests/e2e/*.test.mjs",
+    "test:pdf": "node scripts/check-pdf.mjs",
+    "test": "npm run test:unit && npm run test:e2e && npm run test:pdf"
+  },
+  "dependencies": {
+    "playwright": "^1.63.0"
+  }
+}

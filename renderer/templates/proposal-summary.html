@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Summary {{ opportunity.name | text }}</title>
+<style>
+  @page { size: Letter; margin: 0.6in; }
+  body { font-family: Helvetica, Arial, sans-serif; font-size: 11pt; color: #16325c; margin: 0; }
+  h1 { font-size: 20pt; margin: 0 0 4px; }
+  .meta { color: #54698d; margin-bottom: 18px; }
+  .label { font-size: 8pt; text-transform: uppercase; color: #706e6b; }
+  .box { border: 1px solid #c9c7c5; padding: 14px; margin-bottom: 14px; }
+  .total { font-size: 16pt; font-weight: bold; }
+  .note { background: #fef3c7; padding: 8px; margin: 12px 0; }
+</style>
+</head>
+<body>
+<h1>Summary: {{ opportunity.name }}</h1>
+<div class="meta">Generated {{ generatedDate | date }} &middot; Stage {{ opportunity.stageName }} &middot; Close {{ opportunity.closeDate | date }}</div>
+
+<div class="box">
+  <div class="label">Customer</div>
+  <div>{{ account.name }}</div>
+  <div>{{ contact.name }} &middot; {{ contact.email }}</div>
+</div>
+
+<div class="box">
+  <div class="label">Scope</div>
+  {{#hasLines}}<div>{{ lineCount | number }} line item(s) included in the detailed proposal.</div>{{/hasLines}}
+  {{^hasLines}}<div>No line items on this opportunity.</div>{{/hasLines}}
+  {{#showDiscountSection}}<div class="note">Volume discounts apply to this proposal only. Synthetic demo content.</div>{{/showDiscountSection}}
+</div>
+
+<div class="box">
+  <div class="label">Totals</div>
+  <div>Subtotal {{ subtotalCents | money }}</div>
+  <div>Discount {{ discountTotalCents | money }}</div>
+  <div class="total">Total {{ totalCents | money }}</div>
+</div>
+</body>
+</html>

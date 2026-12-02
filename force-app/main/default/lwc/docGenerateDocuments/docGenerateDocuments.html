@@ -1,0 +1,61 @@
+<template>
+  <lightning-card title="Generate Documents" icon-name="doctype:pdf">
+    <div class="slds-var-p-horizontal_medium slds-var-p-bottom_medium">
+
+      <template if:true={errorMessage}>
+        <div class="slds-notify slds-notify_alert slds-alert_error slds-var-m-bottom_small" role="alert" data-testid="error">
+          <span>{errorMessage}</span>
+          <template if:true={canRetry}>
+            <lightning-button class="slds-var-m-left_small" variant="brand-outline" label="Retry save" onclick={handleRetrySave}></lightning-button>
+          </template>
+        </div>
+      </template>
+
+      <template if:true={notice}>
+        <div class="slds-notify slds-notify_alert slds-theme_info slds-var-m-bottom_small" role="status">{notice}</div>
+      </template>
+
+      <h2 class="slds-text-heading_small slds-var-m-bottom_x-small">1. Choose a template</h2>
+      <lightning-radio-group
+        name="template"
+        label="Template"
+        variant="label-hidden"
+        options={templateOptions}
+        value={templateId}
+        type="radio"
+        disabled={busy}
+        onchange={handleTemplateChange}>
+      </lightning-radio-group>
+
+      <div class="slds-var-m-top_small">
+        <lightning-button variant="brand" label="Generate preview" disabled={busy} onclick={handleGenerate}></lightning-button>
+      </div>
+
+      <template if:true={generating}>
+        <div class="slds-var-m-top_medium" role="status">
+          <lightning-spinner alternative-text="Generating PDF" size="small"></lightning-spinner>
+          <span class="slds-var-m-left_small">Generating PDF…</span>
+        </div>
+      </template>
+
+      <template if:true={hasPreview}>
+        <h2 class="slds-text-heading_small slds-var-m-top_medium slds-var-m-bottom_x-small">2. Preview</h2>
+        <!-- Preview is a blob: URL and is not written to Files. Validate in the sandbox (see docs/salesforce/test-status.md). -->
+        <iframe class="doc-preview" title={previewTitle} src={previewUrl} data-testid="preview"></iframe>
+        <p class="slds-text-body_small slds-var-m-top_x-small">{previewMeta}</p>
+
+        <div class="slds-var-m-top_small">
+          <a class="slds-button slds-button_neutral" href={previewUrl} download={previewFilename} data-testid="download">Download PDF</a>
+          <lightning-button class="slds-var-m-left_x-small" variant="brand" label={saveLabel} disabled={saveDisabled} onclick={handleSaveClick}></lightning-button>
+        </div>
+        <p class="slds-text-body_small slds-text-color_weak slds-var-m-top_x-small">Save attaches this PDF to the record in Files. Nothing is saved until you confirm.</p>
+      </template>
+
+      <template if:true={saved}>
+        <div class="slds-notify slds-notify_alert slds-theme_success slds-var-m-top_medium" role="status" data-testid="saved">
+          Saved to Files as {savedFilename}.
+        </div>
+      </template>
+    </div>
+  </lightning-card>
+</template>

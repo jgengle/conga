@@ -1,0 +1,22 @@
+Proposal: [DocGen Demo] No line items
+Generated Jan 15, 2027 · Stage Prospecting
+
+CUSTOMER                                                   PRIMARY CONTACT
+[DocGen Demo] Juniper & Finch Supply                       Casey O’Flynn
+100 Sample Way                                             casey@example.invalid
+Sampleton 00000 US                                         555-0100
+CLOSE DATE                                                 OPPORTUNITY OWNER
+Mar 31, 2027                                               Demo Owner (synthetic)
+
+Product code                 Product         Qty                 Unit price          Discount   Line total
+
+No line items on this opportunity.
+                                                                                    Subtotal       $0.00
+                                                                               Total discount      $0.00
+                                                                                        Total      $0.00
+
+
+
+
+                                                   Page 1 of 1
+

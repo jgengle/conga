@@ -1,0 +1,864 @@
+{
+  "_notice": "Synthetic fixtures only. Names mirror scripts/apex/seed-demo.apex. Regenerate with: npm run fixtures",
+  "contractVersion": "1.0.0",
+  "records": [
+    {
+      "id": "006SYN000000001AAA",
+      "label": "seed: no line items",
+      "opportunity": {
+        "name": "[DocGen Demo] No line items",
+        "stageName": "Prospecting",
+        "closeDate": "2027-03-31",
+        "ownerName": "Demo Owner (synthetic)",
+        "id": "006SYN000000001AAA"
+      },
+      "lines": [],
+      "showDiscountSection": false,
+      "currencyIsoCode": "USD",
+      "account": {
+        "name": "[DocGen Demo] Juniper & Finch Supply",
+        "billingStreet": "100 Sample Way",
+        "billingCity": "Sampleton",
+        "billingPostalCode": "00000",
+        "billingCountry": "US",
+        "id": "001SYN000000001AAA"
+      },
+      "contact": {
+        "name": "Casey O’Flynn",
+        "email": "casey@example.invalid",
+        "phone": "555-0100",
+        "id": "003SYN000000001AAA"
+      }
+    },
+    {
+      "id": "006SYN000000002AAA",
+      "label": "seed: single line item",
+      "opportunity": {
+        "name": "[DocGen Demo] Single line item",
+        "stageName": "Prospecting",
+        "closeDate": "2027-03-31",
+        "ownerName": "Demo Owner (synthetic)",
+        "id": "006SYN000000002AAA"
+      },
+      "lines": [
+        {
+          "sortOrder": 1,
+          "productCode": "DOCGEN-DEMO-FLT-001-01",
+          "productName": "Precision filter & mounting kit",
+          "description": "Sample line 1 — installation & mounting",
+          "quantity": 1,
+          "unitPrice": 24.5,
+          "discountPct": 10
+        }
+      ],
+      "showDiscountSection": false,
+      "currencyIsoCode": "USD",
+      "account": {
+        "name": "[DocGen Demo] Juniper & Finch Supply",
+        "billingStreet": "100 Sample Way",
+        "billingCity": "Sampleton",
+        "billingPostalCode": "00000",
+        "billingCountry": "US",
+        "id": "001SYN000000002AAA"
+      },
+      "contact": {
+        "name": "Casey O’Flynn",
+        "email": "casey@example.invalid",
+        "phone": "555-0100",
+        "id": "003SYN000000002AAA"
+      }
+    },
+    {
+      "id": "006SYN000000003AAA",
+      "label": "seed: 40 line items (pagination)",
+      "opportunity": {
+        "name": "[DocGen Demo] Pagination sample — a long opportunity name for wrapping",
+        "stageName": "Prospecting",
+        "closeDate": "2027-03-31",
+        "ownerName": "Demo Owner (synthetic)",
+        "id": "006SYN000000003AAA"
+      },
+      "lines": [
+        {
+          "sortOrder": 1,
+          "productCode": "DOCGEN-DEMO-FLT-001-01",
+          "productName": "Precision filter & mounting kit",
+          "description": "Sample line 1 — installation & mounting",
+          "quantity": 1,
+          "unitPrice": 24.5,
+          "discountPct": 10
+        },
+        {
+          "sortOrder": 2,
+          "productCode": "SYN-SUP-200-02",
+          "productName": "Premium support plan",
+          "description": "Sample line 2 — installation & mounting",
+          "quantity": 2,
+          "unitPrice": 480,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 3,
+          "productCode": "SYN-TRN-300-03",
+          "productName": "Onsite training day",
+          "description": "Sample line 3 — installation & mounting",
+          "quantity": 3,
+          "unitPrice": 1950.5,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 4,
+          "productCode": "SYN-STG-500-04",
+          "productName": "Storage block 500 GB",
+          "description": "Sample line 4 — installation & mounting",
+          "quantity": 4,
+          "unitPrice": 75.25,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 5,
+          "productCode": "DOCGEN-DEMO-FLT-001-05",
+          "productName": "Precision filter & mounting kit",
+          "description": "Sample line 5 — installation & mounting",
+          "quantity": 5,
+          "unitPrice": 24.5,
+          "discountPct": 10
+        },
+        {
+          "sortOrder": 6,
+          "productCode": "SYN-SUP-200-06",
+          "productName": "Premium support plan",
+          "description": "Sample line 6 — installation & mounting",
+          "quantity": 1,
+          "unitPrice": 480,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 7,
+          "productCode": "SYN-TRN-300-07",
+          "productName": "Onsite training day",
+          "description": "Sample line 7 — installation & mounting",
+          "quantity": 2,
+          "unitPrice": 1950.5,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 8,
+          "productCode": "SYN-STG-500-08",
+          "productName": "Storage block 500 GB",
+          "description": "Sample line 8 — installation & mounting",
+          "quantity": 3,
+          "unitPrice": 75.25,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 9,
+          "productCode": "DOCGEN-DEMO-FLT-001-09",
+          "productName": "Precision filter & mounting kit",
+          "description": "Sample line 9 — installation & mounting",
+          "quantity": 4,
+          "unitPrice": 24.5,
+          "discountPct": 10
+        },
+        {
+          "sortOrder": 10,
+          "productCode": "SYN-SUP-200-10",
+          "productName": "Premium support plan",
+          "description": "Sample line 10 — installation & mounting",
+          "quantity": 5,
+          "unitPrice": 480,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 11,
+          "productCode": "SYN-TRN-300-11",
+          "productName": "Onsite training day",
+          "description": "Sample line 11 — installation & mounting",
+          "quantity": 1,
+          "unitPrice": 1950.5,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 12,
+          "productCode": "SYN-STG-500-12",
+          "productName": "Storage block 500 GB",
+          "description": "Sample line 12 — installation & mounting",
+          "quantity": 2,
+          "unitPrice": 75.25,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 13,
+          "productCode": "DOCGEN-DEMO-FLT-001-13",
+          "productName": "Precision filter & mounting kit",
+          "description": "Sample line 13 — installation & mounting",
+          "quantity": 3,
+          "unitPrice": 24.5,
+          "discountPct": 10
+        },
+        {
+          "sortOrder": 14,
+          "productCode": "SYN-SUP-200-14",
+          "productName": "Premium support plan",
+          "description": "Sample line 14 — installation & mounting",
+          "quantity": 4,
+          "unitPrice": 480,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 15,
+          "productCode": "SYN-TRN-300-15",
+          "productName": "Onsite training day",
+          "description": "Sample line 15 — installation & mounting",
+          "quantity": 5,
+          "unitPrice": 1950.5,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 16,
+          "productCode": "SYN-STG-500-16",
+          "productName": "Storage block 500 GB",
+          "description": "Sample line 16 — installation & mounting",
+          "quantity": 1,
+          "unitPrice": 75.25,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 17,
+          "productCode": "DOCGEN-DEMO-FLT-001-17",
+          "productName": "Precision filter & mounting kit",
+          "description": "Sample line 17 — installation & mounting",
+          "quantity": 2,
+          "unitPrice": 24.5,
+          "discountPct": 10
+        },
+        {
+          "sortOrder": 18,
+          "productCode": "SYN-SUP-200-18",
+          "productName": "Premium support plan",
+          "description": "Sample line 18 — installation & mounting",
+          "quantity": 3,
+          "unitPrice": 480,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 19,
+          "productCode": "SYN-TRN-300-19",
+          "productName": "Onsite training day",
+          "description": "Sample line 19 — installation & mounting",
+          "quantity": 4,
+          "unitPrice": 1950.5,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 20,
+          "productCode": "SYN-STG-500-20",
+          "productName": "Storage block 500 GB",
+          "description": "Sample line 20 — installation & mounting",
+          "quantity": 5,
+          "unitPrice": 75.25,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 21,
+          "productCode": "DOCGEN-DEMO-FLT-001-21",
+          "productName": "Precision filter & mounting kit",
+          "description": "Sample line 21 — installation & mounting",
+          "quantity": 1,
+          "unitPrice": 24.5,
+          "discountPct": 10
+        },
+        {
+          "sortOrder": 22,
+          "productCode": "SYN-SUP-200-22",
+          "productName": "Premium support plan",
+          "description": "Sample line 22 — installation & mounting",
+          "quantity": 2,
+          "unitPrice": 480,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 23,
+          "productCode": "SYN-TRN-300-23",
+          "productName": "Onsite training day",
+          "description": "Sample line 23 — installation & mounting",
+          "quantity": 3,
+          "unitPrice": 1950.5,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 24,
+          "productCode": "SYN-STG-500-24",
+          "productName": "Storage block 500 GB",
+          "description": "Sample line 24 — installation & mounting",
+          "quantity": 4,
+          "unitPrice": 75.25,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 25,
+          "productCode": "DOCGEN-DEMO-FLT-001-25",
+          "productName": "Precision filter & mounting kit",
+          "description": "Sample line 25 — installation & mounting",
+          "quantity": 5,
+          "unitPrice": 24.5,
+          "discountPct": 10
+        },
+        {
+          "sortOrder": 26,
+          "productCode": "SYN-SUP-200-26",
+          "productName": "Premium support plan",
+          "description": "Sample line 26 — installation & mounting",
+          "quantity": 1,
+          "unitPrice": 480,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 27,
+          "productCode": "SYN-TRN-300-27",
+          "productName": "Onsite training day",
+          "description": "Sample line 27 — installation & mounting",
+          "quantity": 2,
+          "unitPrice": 1950.5,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 28,
+          "productCode": "SYN-STG-500-28",
+          "productName": "Storage block 500 GB",
+          "description": "Sample line 28 — installation & mounting",
+          "quantity": 3,
+          "unitPrice": 75.25,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 29,
+          "productCode": "DOCGEN-DEMO-FLT-001-29",
+          "productName": "Precision filter & mounting kit",
+          "description": "Sample line 29 — installation & mounting",
+          "quantity": 4,
+          "unitPrice": 24.5,
+          "discountPct": 10
+        },
+        {
+          "sortOrder": 30,
+          "productCode": "SYN-SUP-200-30",
+          "productName": "Premium support plan",
+          "description": "Sample line 30 — installation & mounting",
+          "quantity": 5,
+          "unitPrice": 480,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 31,
+          "productCode": "SYN-TRN-300-31",
+          "productName": "Onsite training day",
+          "description": "Sample line 31 — installation & mounting",
+          "quantity": 1,
+          "unitPrice": 1950.5,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 32,
+          "productCode": "SYN-STG-500-32",
+          "productName": "Storage block 500 GB",
+          "description": "Sample line 32 — installation & mounting",
+          "quantity": 2,
+          "unitPrice": 75.25,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 33,
+          "productCode": "DOCGEN-DEMO-FLT-001-33",
+          "productName": "Precision filter & mounting kit",
+          "description": "Sample line 33 — installation & mounting",
+          "quantity": 3,
+          "unitPrice": 24.5,
+          "discountPct": 10
+        },
+        {
+          "sortOrder": 34,
+          "productCode": "SYN-SUP-200-34",
+          "productName": "Premium support plan",
+          "description": "Sample line 34 — installation & mounting",
+          "quantity": 4,
+          "unitPrice": 480,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 35,
+          "productCode": "SYN-TRN-300-35",
+          "productName": "Onsite training day",
+          "description": "Sample line 35 — installation & mounting",
+          "quantity": 5,
+          "unitPrice": 1950.5,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 36,
+          "productCode": "SYN-STG-500-36",
+          "productName": "Storage block 500 GB",
+          "description": "Sample line 36 — installation & mounting",
+          "quantity": 1,
+          "unitPrice": 75.25,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 37,
+          "productCode": "DOCGEN-DEMO-FLT-001-37",
+          "productName": "Precision filter & mounting kit",
+          "description": "Sample line 37 — installation & mounting",
+          "quantity": 2,
+          "unitPrice": 24.5,
+          "discountPct": 10
+        },
+        {
+          "sortOrder": 38,
+          "productCode": "SYN-SUP-200-38",
+          "productName": "Premium support plan",
+          "description": "Sample line 38 — installation & mounting",
+          "quantity": 3,
+          "unitPrice": 480,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 39,
+          "productCode": "SYN-TRN-300-39",
+          "productName": "Onsite training day",
+          "description": "Sample line 39 — installation & mounting",
+          "quantity": 4,
+          "unitPrice": 1950.5,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 40,
+          "productCode": "SYN-STG-500-40",
+          "productName": "Storage block 500 GB",
+          "description": "Sample line 40 — installation & mounting",
+          "quantity": 5,
+          "unitPrice": 75.25,
+          "discountPct": 0
+        }
+      ],
+      "showDiscountSection": false,
+      "currencyIsoCode": "USD",
+      "account": {
+        "name": "[DocGen Demo] Juniper & Finch Supply",
+        "billingStreet": "100 Sample Way",
+        "billingCity": "Sampleton",
+        "billingPostalCode": "00000",
+        "billingCountry": "US",
+        "id": "001SYN000000003AAA"
+      },
+      "contact": {
+        "name": "Casey O’Flynn",
+        "email": "casey@example.invalid",
+        "phone": "555-0100",
+        "id": "003SYN000000003AAA"
+      }
+    },
+    {
+      "id": "006SYN000000004AAA",
+      "label": "edge: special characters + conditional section on",
+      "opportunity": {
+        "name": "O’Brien & Sons <Ltd> \"Pilot\" Café Ñandú",
+        "stageName": "Negotiation",
+        "closeDate": "2027-03-31",
+        "ownerName": "Demo Owner (synthetic)",
+        "id": "006SYN000000004AAA"
+      },
+      "lines": [
+        {
+          "sortOrder": 1,
+          "productCode": "DOCGEN-DEMO-FLT-001-01",
+          "productName": "Precision filter & mounting kit",
+          "description": "Café \"Ñandú\" <b>bold</b> & more, O’Flynn’s order",
+          "quantity": 1,
+          "unitPrice": 24.5,
+          "discountPct": 10
+        },
+        {
+          "sortOrder": 2,
+          "productCode": "SYN-SUP-200-02",
+          "productName": "Premium support plan",
+          "description": "Sample line 2 — installation & mounting",
+          "quantity": 2,
+          "unitPrice": 480,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 3,
+          "productCode": "SYN-TRN-300-03",
+          "productName": "Onsite training day",
+          "description": "Sample line 3 — installation & mounting",
+          "quantity": 3,
+          "unitPrice": 1950.5,
+          "discountPct": 0
+        }
+      ],
+      "showDiscountSection": true,
+      "currencyIsoCode": "USD",
+      "account": {
+        "name": "[DocGen Demo] Juniper & Finch Supply",
+        "billingStreet": "100 Sample Way",
+        "billingCity": "Sampleton",
+        "billingPostalCode": "00000",
+        "billingCountry": "US",
+        "id": "001SYN000000004AAA"
+      },
+      "contact": {
+        "name": "Casey O’Flynn",
+        "email": "casey@example.invalid",
+        "phone": "555-0100",
+        "id": "003SYN000000004AAA"
+      }
+    },
+    {
+      "id": "006SYN000000005AAA",
+      "label": "edge: very long names and descriptions",
+      "opportunity": {
+        "name": "Synthetic enterprise renewal and expansion program for the northern regional distribution network 2027",
+        "stageName": "Negotiation",
+        "closeDate": "2027-03-31",
+        "ownerName": "Demo Owner (synthetic)",
+        "id": "006SYN000000005AAA"
+      },
+      "lines": [
+        {
+          "sortOrder": 1,
+          "productCode": "DOCGEN-DEMO-FLT-001-01",
+          "productName": "Precision filter & mounting kit – extended scope package 1 with regional coverage and onsite handover",
+          "description": "Sample line 1 — installation & mounting",
+          "quantity": 1,
+          "unitPrice": 24.5,
+          "discountPct": 10
+        },
+        {
+          "sortOrder": 2,
+          "productCode": "SYN-SUP-200-02",
+          "productName": "Premium support plan – extended scope package 2 with regional coverage and onsite handover",
+          "description": "Sample line 2 — installation & mounting",
+          "quantity": 2,
+          "unitPrice": 480,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 3,
+          "productCode": "SYN-TRN-300-03",
+          "productName": "Onsite training day – extended scope package 3 with regional coverage and onsite handover",
+          "description": "Sample line 3 — installation & mounting",
+          "quantity": 3,
+          "unitPrice": 1950.5,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 4,
+          "productCode": "SYN-STG-500-04",
+          "productName": "Storage block 500 GB – extended scope package 4 with regional coverage and onsite handover",
+          "description": "Sample line 4 — installation & mounting",
+          "quantity": 4,
+          "unitPrice": 75.25,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 5,
+          "productCode": "DOCGEN-DEMO-FLT-001-05",
+          "productName": "Precision filter & mounting kit – extended scope package 5 with regional coverage and onsite handover",
+          "description": "Sample line 5 — installation & mounting",
+          "quantity": 5,
+          "unitPrice": 24.5,
+          "discountPct": 10
+        },
+        {
+          "sortOrder": 6,
+          "productCode": "SYN-SUP-200-06",
+          "productName": "Premium support plan – extended scope package 6 with regional coverage and onsite handover",
+          "description": "Sample line 6 — installation & mounting",
+          "quantity": 1,
+          "unitPrice": 480,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 7,
+          "productCode": "SYN-TRN-300-07",
+          "productName": "Onsite training day – extended scope package 7 with regional coverage and onsite handover",
+          "description": "Sample line 7 — installation & mounting",
+          "quantity": 2,
+          "unitPrice": 1950.5,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 8,
+          "productCode": "SYN-STG-500-08",
+          "productName": "Storage block 500 GB – extended scope package 8 with regional coverage and onsite handover",
+          "description": "Sample line 8 — installation & mounting",
+          "quantity": 3,
+          "unitPrice": 75.25,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 9,
+          "productCode": "DOCGEN-DEMO-FLT-001-09",
+          "productName": "Precision filter & mounting kit – extended scope package 9 with regional coverage and onsite handover",
+          "description": "Sample line 9 — installation & mounting",
+          "quantity": 4,
+          "unitPrice": 24.5,
+          "discountPct": 10
+        },
+        {
+          "sortOrder": 10,
+          "productCode": "SYN-SUP-200-10",
+          "productName": "Premium support plan – extended scope package 10 with regional coverage and onsite handover",
+          "description": "Sample line 10 — installation & mounting",
+          "quantity": 5,
+          "unitPrice": 480,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 11,
+          "productCode": "SYN-TRN-300-11",
+          "productName": "Onsite training day – extended scope package 11 with regional coverage and onsite handover",
+          "description": "Sample line 11 — installation & mounting",
+          "quantity": 1,
+          "unitPrice": 1950.5,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 12,
+          "productCode": "SYN-STG-500-12",
+          "productName": "Storage block 500 GB – extended scope package 12 with regional coverage and onsite handover",
+          "description": "Sample line 12 — installation & mounting",
+          "quantity": 2,
+          "unitPrice": 75.25,
+          "discountPct": 0
+        }
+      ],
+      "showDiscountSection": false,
+      "currencyIsoCode": "USD",
+      "account": {
+        "name": "[DocGen Demo] Juniper & Finch Supply",
+        "billingStreet": "100 Sample Way",
+        "billingCity": "Sampleton",
+        "billingPostalCode": "00000",
+        "billingCountry": "US",
+        "id": "001SYN000000005AAA"
+      },
+      "contact": {
+        "name": "Casey O’Flynn",
+        "email": "casey@example.invalid",
+        "phone": "555-0100",
+        "id": "003SYN000000005AAA"
+      }
+    },
+    {
+      "id": "006SYN000000006AAA",
+      "label": "edge: permission denied (reads as not found to user)",
+      "opportunity": {
+        "name": "[DocGen Demo] Restricted",
+        "stageName": "Prospecting",
+        "closeDate": "2027-03-31",
+        "ownerName": "Demo Owner (synthetic)",
+        "id": "006SYN000000006AAA"
+      },
+      "lines": [
+        {
+          "sortOrder": 1,
+          "productCode": "DOCGEN-DEMO-FLT-001-01",
+          "productName": "Precision filter & mounting kit",
+          "description": "Sample line 1 — installation & mounting",
+          "quantity": 1,
+          "unitPrice": 24.5,
+          "discountPct": 10
+        },
+        {
+          "sortOrder": 2,
+          "productCode": "SYN-SUP-200-02",
+          "productName": "Premium support plan",
+          "description": "Sample line 2 — installation & mounting",
+          "quantity": 2,
+          "unitPrice": 480,
+          "discountPct": 0
+        }
+      ],
+      "showDiscountSection": false,
+      "access": "denied",
+      "currencyIsoCode": "USD",
+      "account": {
+        "name": "[DocGen Demo] Juniper & Finch Supply",
+        "billingStreet": "100 Sample Way",
+        "billingCity": "Sampleton",
+        "billingPostalCode": "00000",
+        "billingCountry": "US",
+        "id": "001SYN000000006AAA"
+      },
+      "contact": {
+        "name": "Casey O’Flynn",
+        "email": "casey@example.invalid",
+        "phone": "555-0100",
+        "id": "003SYN000000006AAA"
+      }
+    },
+    {
+      "id": "006SYN000000007AAA",
+      "label": "edge: file service fails twice, then succeeds",
+      "opportunity": {
+        "name": "[DocGen Demo] File service retry",
+        "stageName": "Prospecting",
+        "closeDate": "2027-03-31",
+        "ownerName": "Demo Owner (synthetic)",
+        "id": "006SYN000000007AAA"
+      },
+      "lines": [
+        {
+          "sortOrder": 1,
+          "productCode": "DOCGEN-DEMO-FLT-001-01",
+          "productName": "Precision filter & mounting kit",
+          "description": "Sample line 1 — installation & mounting",
+          "quantity": 1,
+          "unitPrice": 24.5,
+          "discountPct": 10
+        },
+        {
+          "sortOrder": 2,
+          "productCode": "SYN-SUP-200-02",
+          "productName": "Premium support plan",
+          "description": "Sample line 2 — installation & mounting",
+          "quantity": 2,
+          "unitPrice": 480,
+          "discountPct": 0
+        }
+      ],
+      "showDiscountSection": false,
+      "simulate": {
+        "fileServiceFailures": 2
+      },
+      "currencyIsoCode": "USD",
+      "account": {
+        "name": "[DocGen Demo] Juniper & Finch Supply",
+        "billingStreet": "100 Sample Way",
+        "billingCity": "Sampleton",
+        "billingPostalCode": "00000",
+        "billingCountry": "US",
+        "id": "001SYN000000007AAA"
+      },
+      "contact": {
+        "name": "Casey O’Flynn",
+        "email": "casey@example.invalid",
+        "phone": "555-0100",
+        "id": "003SYN000000007AAA"
+      }
+    },
+    {
+      "id": "006SYN000000008AAA",
+      "label": "edge: conditional section off, discounts off",
+      "opportunity": {
+        "name": "[DocGen Demo] No discounts",
+        "stageName": "Closed Won",
+        "closeDate": "2027-03-31",
+        "ownerName": "Demo Owner (synthetic)",
+        "id": "006SYN000000008AAA"
+      },
+      "lines": [
+        {
+          "sortOrder": 1,
+          "productCode": "DOCGEN-DEMO-FLT-001-01",
+          "productName": "Precision filter & mounting kit",
+          "description": "Sample line 1 — installation & mounting",
+          "quantity": 1,
+          "unitPrice": 24.5,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 2,
+          "productCode": "SYN-SUP-200-02",
+          "productName": "Premium support plan",
+          "description": "Sample line 2 — installation & mounting",
+          "quantity": 2,
+          "unitPrice": 480,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 3,
+          "productCode": "SYN-TRN-300-03",
+          "productName": "Onsite training day",
+          "description": "Sample line 3 — installation & mounting",
+          "quantity": 3,
+          "unitPrice": 1950.5,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 4,
+          "productCode": "SYN-STG-500-04",
+          "productName": "Storage block 500 GB",
+          "description": "Sample line 4 — installation & mounting",
+          "quantity": 4,
+          "unitPrice": 75.25,
+          "discountPct": 0
+        },
+        {
+          "sortOrder": 5,
+          "productCode": "DOCGEN-DEMO-FLT-001-05",
+          "productName": "Precision filter & mounting kit",
+          "description": "Sample line 5 — installation & mounting",
+          "quantity": 5,
+          "unitPrice": 24.5,
+          "discountPct": 0
+        }
+      ],
+      "showDiscountSection": false,
+      "currencyIsoCode": "USD",
+      "account": {
+        "name": "[DocGen Demo] Juniper & Finch Supply",
+        "billingStreet": "100 Sample Way",
+        "billingCity": "Sampleton",
+        "billingPostalCode": "00000",
+        "billingCountry": "US",
+        "id": "001SYN000000008AAA"
+      },
+      "contact": {
+        "name": "Casey O’Flynn",
+        "email": "casey@example.invalid",
+        "phone": "555-0100",
+        "id": "003SYN000000008AAA"
+      }
+    },
+    {
+      "id": "006SYN000000009AAA",
+      "label": "edge: required close date is blank",
+      "opportunity": {
+        "name": "[DocGen Demo] Missing close date",
+        "stageName": "Prospecting",
+        "closeDate": null,
+        "ownerName": "Demo Owner (synthetic)",
+        "id": "006SYN000000009AAA"
+      },
+      "lines": [
+        {
+          "sortOrder": 1,
+          "productCode": "DOCGEN-DEMO-FLT-001-01",
+          "productName": "Precision filter & mounting kit",
+          "description": "Sample line 1 — installation & mounting",
+          "quantity": 1,
+          "unitPrice": 24.5,
+          "discountPct": 10
+        }
+      ],
+      "showDiscountSection": false,
+      "currencyIsoCode": "USD",
+      "account": {
+        "name": "[DocGen Demo] Juniper & Finch Supply",
+        "billingStreet": "100 Sample Way",
+        "billingCity": "Sampleton",
+        "billingPostalCode": "00000",
+        "billingCountry": "US",
+        "id": "001SYN000000009AAA"
+      },
+      "contact": {
+        "name": "Casey O’Flynn",
+        "email": "casey@example.invalid",
+        "phone": "555-0100",
+        "id": "003SYN000000009AAA"
+      }
+    }
+  ]
+}
